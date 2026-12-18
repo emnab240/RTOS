@@ -1,0 +1,19 @@
+# Builds embarqués (ESP-IDF / Zephyr / CMake)
+build/
+build_*/
+managed_components/
+
+# Config locale ESP-IDF (conserve sdkconfig.defaults*)
+sdkconfig
+sdkconfig.old
+
+# Archives et fichiers temporaires
+*.zip
+*.tar.gz
+*.7z
+*.crdownload
+
+# Fichiers éditeur / OS
+.vscode/
+.DS_Store
+Thumbs.db
